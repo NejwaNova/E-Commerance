@@ -1,0 +1,22 @@
+import 'product_model.dart';
+
+/// A product + how many of it are in the cart.
+/// This is what actually gets persisted to local storage.
+class CartItem {
+  final Product product;
+  int quantity;
+
+  CartItem({required this.product, this.quantity = 1});
+
+  double get subtotal => product.price * quantity;
+
+  Map<String, dynamic> toJson() => {
+        'product': product.toJson(),
+        'quantity': quantity,
+      };
+
+  factory CartItem.fromJson(Map<String, dynamic> json) => CartItem(
+        product: Product.fromJson(json['product'] as Map<String, dynamic>),
+        quantity: json['quantity'] as int? ?? 1,
+      );
+}

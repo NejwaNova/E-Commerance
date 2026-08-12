@@ -1,0 +1,20 @@
+*.iml
+*.class
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.metadata
+
+# Platform folders (generate with `flutter create .`)
+/android/
+/ios/
+/web/
+/linux/
+/macos/
+/windows/
+
+.DS_Store
