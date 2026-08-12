@@ -1,4 +1,4 @@
-# Fake Store — Flutter E-Commerce App
+# Nova Store — Flutter E-Commerce App
 
 A fully functional e-commerce app built with Flutter, backed by the
 [Fake Store API](https://fakestoreapi.com).
@@ -109,10 +109,10 @@ Initialize and push:
 ```bash
 git init
 git add .
-git commit -m "chore: scaffold Flutter project structure"
-git branch -M main
-git remote add origin <your-repo-url>
-git push -u origin main
+git commit -m "e commerce final release"
+git branch -M master
+git remote add origin https://github.com/NejwaNova/E-Commerance.git
+git push -u origin master
 ```
 
 ## Known trade-offs (by design, given the API's scope)
